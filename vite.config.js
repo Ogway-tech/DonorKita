@@ -21,4 +21,6 @@ export default defineConfig({
             ignored: ['**/storage/framework/views/**'],
         },
     },
+    // TAMBAHKAN: Output ke public/ agar Vercel bisa baca
+    outDir: 'public',
 });
