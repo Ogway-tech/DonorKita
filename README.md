@@ -323,3 +323,4 @@ Pemeriksaan HTTP langsung (server berjalan) juga diverifikasi: halaman publik, C
 - Untuk membersihkan cache: `php artisan optimize:clear`.
 - Jika `php artisan view:cache` dijalankan, bersihkan dengan `php artisan view:clear` setelah mengubah Blade.
 - Jangan menjalankan `git init` atau perintah Git dari folder induk pengguna; repositori proyek berada di folder `UAS-Pemrograman` ini.
+# DonorKita
